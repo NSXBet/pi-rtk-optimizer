@@ -65,6 +65,7 @@
     "@earendil-works/pi-coding-agent": "^0.74.0 || ^0.75.0 || ^0.78.0 || ^0.79.0 || ^0.80.0"
   },
   "overrides": {
+    "cross-spawn": "7.1.2",
     "protobufjs": "7.6.3",
     "ws": "8.21.0"
   }
